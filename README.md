@@ -48,6 +48,6 @@ Building clean full-stack web apps, AI assistants, and practical student tools.
 ### GitHub Overview
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushkholiya&show_icons=true&theme=transparent&hide_border=true&title_color=38bdf8&icon_color=e11d48&text_color=94a3b8" alt="Ayush's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushkholiya&layout=compact&theme=transparent&hide_border=true&title_color=38bdf8&text_color=94a3b8" alt="Top Languages" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=ayushkholiya&theme=transparent&hide_border=true&ring=e11d48&fire=e11d48&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=94a3b8&currStreakNum=f1f5f9&sideNums=f1f5f9" alt="Ayush's GitHub streak" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ayushkholiya&theme=transparent" alt="Top Languages" />
 </div>
