@@ -40,7 +40,7 @@ Building clean full-stack web apps, AI assistants, and practical student tools.
 | Project | Description | Tech |
 | :--- | :--- | :--- |
 | [**pricepulse-compare**](https://github.com/ayushkholiya/pricepulse-compare) | Cross-store e-commerce product & price comparison web app | `Next.js` `TypeScript` `Tailwind CSS` |
-| [**gehu-assist-chatbot**](https://github.com/ayushkholiya/gehu-assist-chatbot) | AI + Local RAG college chatbot with 2,625+ PYQs, fees, bus routes & PDF/URL training | `Python` `FastAPI` `TF-IDF RAG` `Gemini` |
+| [**gehu-assist-chatbot**](https://github.com/ayushkholiya/gehu-assist-chatbot) ([Live](https://gehu-assist-chatbot.onrender.com)) | AI + Local RAG college chatbot with 2,625+ PYQs, fees, bus routes & PDF/URL training | `Python` `FastAPI` `TF-IDF RAG` `Gemini` |
 | [**pbl-2nd-year-team-kholia390**](https://github.com/ayushkholiya/pbl-2nd-year-team-kholia390) | GEHU 2nd Year Project-Based Learning (PBL) academic project | `C++` |
 
 ---
